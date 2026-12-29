@@ -1,0 +1,389 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ashley｜FDE 实践 × 全球营销</title><meta name="description" content="Ashley 的个人作品集，展示电气制造业 AI 工作流、全球品牌营销与 AIGC 广告。"><meta name="theme-color" content="#060607"><style>/*! tailwindcss v4.2.1 | MIT License | https://tailwindcss.com */
+@layer theme{:root,:host{--font-sans:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";--font-mono:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;--spacing:.25rem;--default-font-family:var(--font-sans);--default-mono-font-family:var(--font-mono)}}@layer base{*,:after,:before,::backdrop{box-sizing:border-box;border:0 solid;margin:0;padding:0}::file-selector-button{box-sizing:border-box;border:0 solid;margin:0;padding:0}html,:host{-webkit-text-size-adjust:100%;tab-size:4;line-height:1.5;font-family:var(--default-font-family,ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji");font-feature-settings:var(--default-font-feature-settings,normal);font-variation-settings:var(--default-font-variation-settings,normal);-webkit-tap-highlight-color:transparent}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;-webkit-text-decoration:inherit;-webkit-text-decoration:inherit;-webkit-text-decoration:inherit;-webkit-text-decoration:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,samp,pre{font-family:var(--default-mono-font-family,ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace);font-feature-settings:var(--default-mono-font-feature-settings,normal);font-variation-settings:var(--default-mono-font-variation-settings,normal);font-size:1em}small{font-size:80%}sub,sup{vertical-align:baseline;font-size:75%;line-height:0;position:relative}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}:-moz-focusring{outline:auto}progress{vertical-align:baseline}summary{display:list-item}ol,ul,menu{list-style:none}img,svg,video,canvas,audio,iframe,embed,object{vertical-align:middle;display:block}img,video{max-width:100%;height:auto}button,input,select,optgroup,textarea{font:inherit;font-feature-settings:inherit;font-variation-settings:inherit;letter-spacing:inherit;color:inherit;opacity:1;background-color:#0000;border-radius:0}::file-selector-button{font:inherit;font-feature-settings:inherit;font-variation-settings:inherit;letter-spacing:inherit;color:inherit;opacity:1;background-color:#0000;border-radius:0}:where(select:is([multiple],[size])) optgroup{font-weight:bolder}:where(select:is([multiple],[size])) optgroup option{padding-inline-start:20px}::file-selector-button{margin-inline-end:4px}::placeholder{opacity:1}@supports (not ((-webkit-appearance:-apple-pay-button))) or (contain-intrinsic-size:1px){::placeholder{color:currentColor}@supports (color:color-mix(in lab, red, red)){::placeholder{color:color-mix(in oklab, currentcolor 50%, transparent)}}}textarea{resize:vertical}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-date-and-time-value{min-height:1lh;text-align:inherit}::-webkit-datetime-edit{display:inline-flex}::-webkit-datetime-edit-fields-wrapper{padding:0}::-webkit-datetime-edit{padding-block:0}::-webkit-datetime-edit-year-field{padding-block:0}::-webkit-datetime-edit-month-field{padding-block:0}::-webkit-datetime-edit-day-field{padding-block:0}::-webkit-datetime-edit-hour-field{padding-block:0}::-webkit-datetime-edit-minute-field{padding-block:0}::-webkit-datetime-edit-second-field{padding-block:0}::-webkit-datetime-edit-millisecond-field{padding-block:0}::-webkit-datetime-edit-meridiem-field{padding-block:0}::-webkit-calendar-picker-indicator{line-height:1}:-moz-ui-invalid{box-shadow:none}button,input:where([type=button],[type=reset],[type=submit]){appearance:button}::file-selector-button{appearance:button}::-webkit-inner-spin-button{height:auto}::-webkit-outer-spin-button{height:auto}[hidden]:where(:not([hidden=until-found])){display:none!important}}@layer components;@layer utilities{.relative{position:relative}.static{position:static}.start{inset-inline-start:var(--spacing)}.block{display:block}.table{display:table}.resize{resize:both}}:root{--ink:#060607;--panel:#101012;--paper:#f2f1ec;--muted:#9a9a9f;--line:#ffffff2e;--lime:#c8ff37;--violet:#9b5cff;--orange:#ff7a45;--cyan:#60e6ff}*{box-sizing:border-box}.sr-only{clip:rect(0, 0, 0, 0);white-space:nowrap;border:0;width:1px;height:1px;margin:-1px;padding:0;position:absolute;overflow:hidden}html{scroll-behavior:smooth}body{background:var(--ink);color:var(--paper);margin:0;font-family:Helvetica Neue,PingFang SC,Microsoft YaHei,Arial,sans-serif}a{color:inherit;text-decoration:none}button,a{-webkit-tap-highlight-color:transparent}button:not(:disabled){cursor:pointer}a:focus-visible,button:focus-visible{outline:3px solid var(--lime);outline-offset:4px}main{overflow:hidden}.site-header{z-index:10;border-bottom:1px solid var(--line);text-transform:uppercase;letter-spacing:.08em;grid-template-columns:1fr auto 1fr;align-items:center;gap:32px;height:92px;padding:0 4.2vw;font-size:12px;transition:top .38s cubic-bezier(.2,.8,.2,1),left .38s cubic-bezier(.2,.8,.2,1),right .38s cubic-bezier(.2,.8,.2,1),height .38s cubic-bezier(.2,.8,.2,1),padding .38s cubic-bezier(.2,.8,.2,1),border-color .3s,border-radius .38s,background-color .3s,box-shadow .3s,-webkit-backdrop-filter .3s,backdrop-filter .3s;display:grid;position:absolute;inset:0 0 auto}.site-header.is-floating{-webkit-backdrop-filter:blur(22px)saturate(155%);backdrop-filter:blur(22px)saturate(155%);background:#08080b9e;border:1px solid #ffffff29;border-radius:18px;height:68px;padding:0 24px;animation:.45s cubic-bezier(.2,.8,.2,1) both header-arrive;position:fixed;inset:14px 22px auto;box-shadow:0 18px 60px #0000005c,inset 0 1px #ffffff14}.site-header nav{grid-column:2;justify-content:center;align-items:center;gap:clamp(24px,4vw,72px);display:flex}.site-header nav a{color:#c8c8cc;padding:9px 0;transition:color .25s,transform .25s;position:relative}.site-header nav a:after{content:"";background:var(--lime);height:1px;transition:right .3s cubic-bezier(.2,.8,.2,1);position:absolute;bottom:3px;left:0;right:100%}.site-header nav a:hover{color:#fff;transform:translateY(-2px)}.site-header nav a:hover:after{right:0}.site-header>.nav-contact{color:#fff;background:linear-gradient(105deg,#7b3dff,#d43bff 50%,#ff7a45);border:1px solid #ffffff6b;border-radius:999px;grid-column:3;justify-self:end;padding:10px 18px;font-weight:800;transition:transform .25s,box-shadow .25s;box-shadow:0 0 28px #ad42ff38}.site-header>.nav-contact:hover{transform:translateY(-2px);box-shadow:0 10px 32px #ad42ff66}.gradient-button{isolation:isolate;color:#fff;letter-spacing:.06em;text-transform:uppercase;background:linear-gradient(105deg,#7b3dff 0%,#d43bff 42%,#ff7a45 100%);border:1px solid #ffffff73;border-radius:999px;justify-content:center;align-items:center;gap:26px;min-height:50px;padding:0 25px;font-size:13px;font-weight:800;transition:transform .28s cubic-bezier(.2,.8,.2,1),box-shadow .28s,border-color .28s,filter .28s;display:inline-flex;position:relative;overflow:hidden;box-shadow:0 0 36px #ad42ff38}.gradient-button:before{content:"";z-index:-1;background:linear-gradient(105deg,#ffffff5c,#0000 35% 65%,#ffffff47);transition:transform .55s cubic-bezier(.2,.8,.2,1);position:absolute;inset:-2px;transform:translate(-115%)}.gradient-button:hover{filter:saturate(1.12)brightness(1.06);border-color:#ffffffd1;transform:translateY(-4px)scale(1.018);box-shadow:0 14px 48px #ad42ff73,inset 0 0 0 1px #ffffff14}.gradient-button:hover:before{transform:translate(115%)}.gradient-button:active{transform:translateY(-1px)scale(.99)}.gradient-button.compact{min-height:40px;padding:0 18px;font-size:11px}.hero{isolation:isolate;border-bottom:1px solid var(--line);background:radial-gradient(circle at 65% 48%,#9a5cff24,#0000 20%),linear-gradient(#ffffff06 1px,#0000 1px) 0 0/80px 80px,linear-gradient(90deg,#ffffff06 1px,#0000 1px) 0 0/80px 80px;flex-direction:column;justify-content:center;min-height:880px;padding:138px 4.2vw 64px;display:flex;position:relative;overflow:hidden}.hero-video,.hero-video-shade{position:absolute;inset:0}.hero-video{z-index:-2;object-fit:cover;opacity:.56;filter:saturate(.82)contrast(1.2)brightness(.66)hue-rotate(18deg);width:100%;height:100%;transform:scale(1.04)}.hero-video-shade{z-index:-1;background:linear-gradient(90deg,#040407e0,#0404074d 58%,#040407a8),linear-gradient(#0000 52%,#040407e6);overflow:hidden}.hero-video-shade:before{content:"";mix-blend-mode:screen;filter:blur(36px)saturate(1.15);opacity:.62;background:radial-gradient(circle at 18% 32%,#ffcc3740,#0000 24%),radial-gradient(circle at 78% 28%,#ff484838,#0000 25%),radial-gradient(circle at 67% 76%,#52ff8e33,#0000 27%),radial-gradient(circle at 36% 74%,#ac4cff4d,#0000 28%);animation:14s ease-in-out infinite alternate chroma-drift;position:absolute;inset:-18%}.hero-kicker{letter-spacing:.22em;color:var(--muted);z-index:4;font-size:10px;display:block;position:absolute;top:120px;left:4.2vw}.hero-content{z-index:2;width:max-content;max-width:92vw;position:relative;transform:translate(2.8vw)}.hero h1{letter-spacing:-.07em;text-transform:uppercase;white-space:nowrap;margin:15px 0 35px;font-family:Impact,Arial Narrow,PingFang SC,sans-serif;font-size:clamp(96px,15.3vw,248px);line-height:.78}.hero h1 span{color:#0000;-webkit-text-stroke:1.5px #ffffffb3;letter-spacing:-.04em;font-size:.52em;display:block}.hero-bottom{z-index:3;align-items:center;margin-top:34px;display:flex;position:relative}.hero-work-button{text-align:center;gap:0;min-width:148px}.hero-role{z-index:3;white-space:nowrap;flex-wrap:nowrap;align-items:center;gap:14px;font-size:clamp(21px,2.1vw,34px);font-weight:800;display:flex;position:relative}.hero-role span:nth-child(2){color:var(--lime)}.hero-role-primary{margin-top:2px}.hero-portrait-visual{z-index:1;aspect-ratio:1;pointer-events:none;filter:drop-shadow(0 28px 70px #0000006b);width:clamp(390px,43vw,720px);animation:6s ease-in-out infinite alternate portrait-float;position:absolute;top:51%;left:68.5%;transform:translate(-50%,-50%)}.hero-portrait-visual img{object-fit:contain;width:100%;height:100%}.section-pad{padding:130px 4.2vw}.section-heading{margin-bottom:74px}.section-heading p,.eyebrow{color:var(--muted);letter-spacing:.22em;text-transform:uppercase;margin:0 0 12px;font-size:10px;font-weight:800}.section-number{color:var(--lime);font-size:11px;font-weight:900}.section-heading h2,footer h2{letter-spacing:-.045em;margin:8px 0 0;font-family:Impact,Arial Narrow,PingFang SC,sans-serif;font-size:clamp(72px,9vw,150px);line-height:.9}.about .section-heading p{color:#c8ff37;font-size:14px}.about{background:#0a0a0b}.about-grid{grid-template-columns:minmax(360px,.72fr) 1.28fr;align-items:center;gap:7vw;display:grid}.portrait-slot{aspect-ratio:1;border:1px solid var(--line);background:linear-gradient(145deg,#19191c,#09090a);padding:16px}.profile-photo{object-fit:cover;width:100%;height:100%;display:block}.about-copy{flex-direction:column;justify-content:center;display:flex}.about-points{gap:14px;display:grid}.about-point{border:1px solid var(--line);transform-origin:50%;background:#ffffff06;grid-template-columns:92px 1fr;align-items:center;gap:26px;padding:28px 30px;transition:transform .34s cubic-bezier(.2,.8,.2,1),opacity .34s,border-color .34s,background-color .34s,box-shadow .34s;display:grid}.about-point>span{color:var(--lime);letter-spacing:-.05em;align-self:center;font-size:clamp(44px,4vw,64px);font-weight:900;line-height:.9}.about-point p{margin:0;font-size:clamp(17px,1.45vw,24px);font-weight:650;line-height:1.65}.about-points:has(.about-point:hover) .about-point:not(:hover){opacity:.48;transform:scale(.965)}.about-point:hover{z-index:2;background:#c8ff370e;border-color:#c8ff378c;transform:scale(1.035);box-shadow:0 22px 50px #00000047}.work{padding-left:0;padding-right:0}.wide-heading,.group-intro,.subsection-title{margin-left:4.2vw;margin-right:4.2vw}.project-stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);grid-template-columns:repeat(3,minmax(180px,1fr));margin:-18px 4.2vw 84px;display:grid}.project-stats div{border-right:1px solid var(--line);text-align:center;flex-direction:column;justify-content:center;align-items:center;min-height:210px;padding:38px 24px;display:flex}.project-stats div:last-child{border-right:0}.project-stats strong{color:#f5fbff;letter-spacing:-.045em;-webkit-text-stroke:1px #60e6ffb8;text-shadow:0 0 15px #60e6ff4d,0 0 42px #9b5cff38;margin-bottom:14px;font-size:clamp(54px,6vw,96px);line-height:.92;display:block}.project-stats span{color:#d5d5dc;font-size:clamp(14px,1.2vw,19px);font-weight:700}.work-group{border-top:1px solid var(--line);padding:92px 0 125px}.group-intro{grid-template-columns:1.2fr .8fr;align-items:end;gap:60px;margin-bottom:42px;display:grid}.group-intro h3{letter-spacing:-.05em;margin:0;font-family:Impact,Arial Narrow,sans-serif;font-size:clamp(60px,9vw,150px);line-height:.82}.brand-insta .group-intro h3{color:#f5ff00}.brand-anker .group-intro h3{color:#1297ff}.personal-work .group-intro h3{white-space:nowrap;font-size:clamp(54px,7.3vw,124px)}.group-intro>p{max-width:560px;color:var(--muted);justify-self:end;margin:0;line-height:1.8}.carousel-shell{position:relative}.carousel-controls{z-index:6;pointer-events:none;position:absolute;inset:0}.carousel-controls button{border:1px solid var(--line);color:#fff;cursor:pointer;pointer-events:auto;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);background:#050507b8;border-radius:50%;width:45px;height:45px;font-size:18px;transition:transform .25s cubic-bezier(.2,.8,.2,1),background-color .25s,color .25s,border-color .25s,box-shadow .25s;position:absolute;top:42%}.carousel-prev{left:20px}.carousel-next{right:20px}.carousel-controls button:hover{color:#000;background:#fff;border-color:#fff;transform:translateY(-3px)scale(1.06);box-shadow:0 10px 28px #ffffff26}.carousel-controls button:active{transform:translateY(0)scale(.96)}.work-rail{scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#555 transparent;grid-auto-columns:minmax(320px,27vw);grid-auto-flow:column;gap:16px;padding:0 4.2vw 25px;display:grid;overflow-x:auto}.work-card{scroll-snap-align:start;transition:color .3s}.work-visual{aspect-ratio:9/16;border:1px solid var(--line);background:#17171a;place-items:center;transition:transform .35s;display:grid;position:relative;overflow:hidden}.work-visual>img{z-index:1;object-fit:cover;width:100%;height:100%;position:absolute;inset:0}.work-visual:has(>img):before{display:none}.work-visual:has(>img):after{display:none}.work-visual:has(>img) .play-mark{-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);background:#0000005c}.work-card:hover .work-visual{border-color:#ffffff57;transform:translateY(-9px)scale(1.008)}.work-visual:before,.work-visual:after{content:"";filter:blur(2px);border-radius:50%;position:absolute}.work-visual:before{aspect-ratio:1;background:linear-gradient(145deg,#2c2c31,#0d0d0e);width:76%}.work-visual:after{aspect-ratio:1;border:1px solid #ffffff38;width:50%;box-shadow:0 0 60px}.work-visual.accent-lime{color:#c8ff3740}.work-visual.accent-lime:after{background:radial-gradient(circle,#c8ff37cc,#c8ff370d 65%)}.work-visual.accent-blue{color:#60e6ff40}.work-visual.accent-blue:after{background:linear-gradient(145deg,#60e6ffe6,#9b5cff26);border-radius:18% 82% 45% 55%}.card-index{z-index:2;color:#fff;font-size:12px;font-weight:800;position:absolute;top:18px;left:18px}.play-mark{z-index:2;aspect-ratio:1;color:#fff;border:1px solid #fff9;border-radius:50%;place-items:center;width:66px;font-size:16px;display:grid;position:relative}.work-card-copy{text-align:center;justify-content:center;padding:19px 2px;display:flex}.work-card-copy>div{width:100%}.work-card-copy h4{margin:0;font-size:21px}.personal-work{padding-bottom:60px}.subsection-title{border-top:1px solid var(--line);grid-template-columns:auto 1fr auto;align-items:baseline;gap:18px;padding:42px 0 20px;display:grid}.subsection-title>span{color:var(--lime);font-size:11px}.subsection-title h4{margin:0;font-size:34px}.subsection-title p{color:var(--muted);margin:0;font-size:13px}.ad-case-grid{grid-template-columns:minmax(0,1.22fr) minmax(430px,.78fr);align-items:stretch;gap:22px;padding:0 4.2vw 100px;display:grid}.ad-case{border:1px solid var(--line);background:var(--panel);flex-direction:column;height:100%;display:flex}.portrait-case{justify-self:stretch;width:100%;max-width:none}.case-video{object-fit:contain;background:#050506;width:100%;display:block}.landscape-case .case-video,.portrait-case .case-video{aspect-ratio:auto;height:clamp(560px,50vw,720px)}.case-copy{flex:1;padding:28px}.case-copy h4{white-space:nowrap;align-items:center;min-height:2.3em;margin:8px 0 28px;font-size:clamp(19px,1.55vw,29px);display:flex}.case-line{border-top:1px solid var(--line);grid-template-columns:90px 1fr;gap:20px;padding:14px 0;display:grid}.case-line:first-of-type{align-items:center;min-height:142px}.case-line:last-of-type{align-items:center;min-height:94px}.case-line span{color:var(--muted);font-size:11px}.case-line p{margin:0;line-height:1.7}.remake-title{margin-top:15px}.remake-rail{grid-template-columns:repeat(3,1fr);gap:16px;padding:0 4.2vw 70px;display:grid}.remake-card{background:var(--panel);border:1px solid var(--line)}.remake-video{aspect-ratio:9/16;object-fit:cover;background:#09090a;width:100%;display:block}.remake-card>div:last-child{padding:22px}.remake-card h4{margin:8px 0 0;font-size:22px}.remake-card p{color:var(--muted);margin:12px 0 0;font-size:13px;line-height:1.7}.resume{background:var(--paper);color:#0b0b0c}.resume .section-heading p{color:#626267}.resume-grid{grid-template-columns:.52fr 1.48fr;align-items:stretch;gap:5vw;display:grid}.resume-intro{place-items:center;min-height:100%;display:grid}.resume-download{min-width:240px;min-height:68px;padding:0 34px;font-size:16px}.timeline{border-top:1px solid #00000040}.timeline article{border-bottom:1px solid #00000040;grid-template-columns:150px minmax(300px,1.05fr) minmax(240px,1fr);align-items:start;gap:22px;padding:33px 0;display:grid}.timeline time,.timeline>article>span{color:#6c6c70;font-size:12px;line-height:1.7}.timeline>article>span{color:#555b64;white-space:nowrap;align-self:center;font-size:clamp(13px,1.05vw,16px);font-weight:650}.timeline h3{white-space:nowrap;margin:0 0 7px;font-size:clamp(20px,1.7vw,24px)}.timeline p{color:#55555a;margin:0;font-size:14px}footer{background:radial-gradient(circle at 75% 70%,#9b5cff24,#0000 24%),#070708;min-height:720px;padding:120px 4.2vw 65px;position:relative}.contact-heading{margin:0}.contact-heading p{color:var(--muted)}.contact-heading h2{max-width:1000px}.footer-contact{text-align:center;flex-direction:column;align-items:center;gap:24px;padding:0;display:flex;position:absolute;top:58%;left:50%;transform:translate(-50%,-50%)}.contact-copy{color:#fff1f8;font:inherit;letter-spacing:.01em;text-align:left;-webkit-text-stroke:1.1px #ff2f92;paint-order:stroke fill;text-shadow:0 0 2px #ffffffb3,0 0 8px #ff2f92f2,0 0 18px #ff2f92b3,0 0 34px #ff2f9261;background:0 0;border:0;padding:0;font-size:clamp(18px,1.55vw,25px);font-weight:700;transition:color .25s,transform .25s,text-shadow .25s}.contact-copy:hover{color:#fff;text-shadow:0 0 3px #fff,0 0 10px #ff2f92,0 0 24px #ff2f92d9,0 0 42px #ff2f927a;transform:translate(5px)}.footer-ending{color:#f3f3f5;letter-spacing:-.045em;margin:0;font-family:Impact,Arial Narrow,PingFang SC,sans-serif;font-size:clamp(72px,9vw,150px);font-weight:400;line-height:.9;position:absolute;bottom:72px;right:4.2vw}.footer-copyright{color:var(--muted);margin:0;font-size:11px;position:absolute;bottom:44px;right:4.2vw}.copy-toast{z-index:50;color:#fff;text-align:center;opacity:0;pointer-events:none;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);background:#09090cdb;border:1px solid #ffffff38;border-radius:999px;min-width:160px;padding:13px 20px;font-size:13px;transition:opacity .25s,transform .25s;position:fixed;bottom:32px;left:50%;transform:translate(-50%,18px)}.copy-toast.is-visible{opacity:1;transform:translate(-50%)}@keyframes portrait-float{0%{transform:translate(-50%,-50%)translateY(-5px)rotate(-1deg)}to{transform:translate(-50%,-50%)translateY(9px)rotate(1deg)}}@keyframes header-arrive{0%{opacity:0;transform:translateY(-18px)scale(.985)}to{opacity:1;transform:translateY(0)scale(1)}}@keyframes chroma-drift{0%{transform:translate(-3%,-2%)scale(1.02)rotate(-3deg)}to{transform:translate(4%,3%)scale(1.12)rotate(4deg)}}@media (width<=980px){.site-header nav{gap:24px}.hero{min-height:820px}.hero h1{white-space:normal;font-size:clamp(86px,19vw,170px)}.hero-portrait-visual{opacity:.72;top:44%;left:73%}.about-grid,.resume-grid{grid-template-columns:1fr}.portrait-slot{justify-self:center;width:100%;max-width:620px}.ad-case-grid{grid-template-columns:1fr}.portrait-case{justify-self:center;max-width:620px}.landscape-case .case-video{aspect-ratio:16/9;height:auto}.portrait-case .case-video{aspect-ratio:9/16;height:auto}.case-copy h4,.case-line:first-of-type,.case-line:last-of-type{min-height:0}footer{min-height:700px}}@media (width<=680px){.site-header{height:72px;padding:0 20px}.site-header.is-floating{border-radius:15px;height:60px;padding:0 14px;inset:8px 8px auto}.site-header{grid-template-columns:1fr auto}.site-header nav{grid-column:1;gap:13px;width:100%;font-size:9px}.site-header>.nav-contact{white-space:nowrap;grid-column:2;padding:8px 11px;font-size:9px}.hero{min-height:760px;padding:105px 20px 38px}.hero-kicker{top:91px;left:20px}.hero-content{max-width:100%;transform:translate(0)}.hero h1{margin-top:60px;font-size:clamp(78px,26vw,122px);line-height:.82}.hero h1 span{font-size:.45em}.hero-portrait-visual{opacity:.5;width:320px;top:44%;left:72%}.hero-role{gap:7px;max-width:94vw;font-size:clamp(11px,3.4vw,16px)}.section-pad{padding:85px 20px}.wide-heading,.group-intro,.subsection-title{margin-left:20px;margin-right:20px}.section-heading{margin-bottom:50px}.about-grid{gap:45px}.about-point{grid-template-columns:58px 1fr;gap:12px;padding:21px 18px}.about-point>span{font-size:38px}.project-stats{grid-template-columns:1fr;margin-left:20px;margin-right:20px}.project-stats div,.project-stats div:nth-child(2),.project-stats div:last-child{border-right:0;border-bottom:1px solid var(--line);min-height:170px;padding:24px 0}.group-intro{grid-template-columns:1fr;gap:24px}.group-intro>p{justify-self:start}.work-rail{grid-auto-columns:82vw;padding-left:20px;padding-right:20px}.carousel-controls{margin-right:20px}.subsection-title{grid-template-columns:auto 1fr}.subsection-title p{grid-column:2}.ad-case-grid,.remake-rail{padding-left:20px;padding-right:20px}.case-copy h4{white-space:normal}.remake-rail{scroll-snap-type:x mandatory;grid-template-columns:none;grid-auto-columns:82vw;grid-auto-flow:column;display:grid;overflow-x:auto}.remake-card{scroll-snap-align:start}.case-line{grid-template-columns:1fr;gap:6px}.timeline article{grid-template-columns:1fr;gap:10px}.timeline h3{white-space:normal}footer{min-height:700px;padding:85px 20px 45px}.footer-contact{width:calc(100% - 40px);top:55%}.footer-ending{bottom:66px;right:20px}.footer-copyright{bottom:38px;right:20px}}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,:before,:after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}.hero-video{display:none}}
+
+section[id],footer{scroll-margin-top:30px}
+.field{border-block:1px solid var(--line);background:#09090b}
+.field-nav button{font-weight:700;border-bottom:2px solid transparent;transition:.22s;color:var(--muted)}
+.field-nav span{color:var(--lime)}
+.field-nav button[aria-pressed=true],.field-nav button:hover{color:white;border-color:var(--lime)}
+@keyframes arrive{from{opacity:.5;transform:translateY(4px)}}
+@media(min-width:681px) and (max-width:1170px){.site-header nav{gap:24px}}
+@media(max-width:760px){.section-heading h2,.footer-ending{font-size:clamp(45px,14.6vw,75px)}.site-header nav{gap:12px;white-space:nowrap}.personal-work .group-intro h3{font-size:clamp(35px,11vw,56px)}.hero-role{font-size:clamp(12px,4.2vw,17px)}}
+
+.hero{align-items:center;min-height:max(790px,98svh)}
+.hero-content{transform:none;text-align:center}
+.hero-role,.hero-bottom{justify-content:center}
+.hero h1{line-height:.9;margin-bottom:36px}
+.hero h1 span{margin-bottom:.15em}
+.hero-role{font-size:clamp(18px,2.03vw,33px)}
+.about{display:grid;grid-template-columns:.72fr 1.28fr;align-items:center;gap:6vw}
+.about .section-heading{margin-bottom:0}
+.about-grid{display:block}
+.about-point p{font-size:clamp(16px,1.28vw,22px);line-height:1.75}
+.about-point{grid-template-columns:72px 1fr}
+.field-case h4{text-wrap:balance}
+.field .section-heading h2{word-spacing:.03em}
+.personal-work .case-copy h4{white-space:normal}
+@media(max-width:1000px){
+.about{grid-template-columns:1fr;gap:44px}
+.hero{min-height:90svh}
+.hero h1{font-size:clamp(96px,22vw,188px)}
+}
+@media(max-width:680px){
+.hero{min-height:max(640px,92svh)}
+.hero h1{margin:0 0 28px;font-size:clamp(76px,27vw,136px)}
+.hero-role{font-size:clamp(11px,3.95vw,18px);gap:8px}
+.about-point{grid-template-columns:42px 1fr;gap:12px;padding:22px 15px}
+.about-point>span{font-size:33px}
+.about-point p{font-size:15px}
+.site-header nav{gap:18px}
+.site-header nav,.site-header>.nav-contact{font-size:11px}
+}
+@media(max-width:360px){.site-header nav{gap:12px}.site-header nav,.site-header>.nav-contact{font-size:10px}}
+.hero h1{text-transform:none;letter-spacing:-.012em;margin-bottom:clamp(44px,5vw,88px)}
+.hero h1 span{margin-bottom:.22em}
+.about-point p{text-wrap:pretty}
+#work{padding-bottom:clamp(32px,3.6vw,64px)}
+footer#contact{
+  display:grid;grid-template-columns:1fr auto;align-items:center;
+  column-gap:24px;row-gap:6px;min-height:0;border-top:1px solid var(--line);
+  padding:clamp(30px,3.2vw,55px) 4.2vw clamp(72px,12svh,120px);
+}
+#contact .contact-heading{grid-row:1/3;margin:0}
+#contact h2{font-size:clamp(46px,5vw,84px);line-height:1.06}
+#contact .footer-contact,#contact .footer-copyright{position:static;transform:none;justify-self:end}
+#contact .footer-contact{width:auto;align-self:end}
+#contact .footer-copyright{align-self:start}
+#contact .contact-copy{min-height:40px}
+@media(max-width:680px){
+ .hero h1{margin-bottom:40px}
+ footer#contact{padding:26px 20px calc(clamp(54px,8svh,76px) + env(safe-area-inset-bottom,0px))}
+ #contact .contact-copy{font-size:clamp(16px,4.7vw,20px)}
+}
+@media(max-width:580px){
+ footer#contact{grid-template-columns:1fr;row-gap:10px}
+ #contact h2{font-size:clamp(34px,9.5vw,48px)}
+ #contact .footer-contact{justify-self:start}
+ #contact .footer-copyright{justify-self:start}
+}
+.site-header nav a[aria-current="location"]{color:#fff}
+.site-header nav a[aria-current="location"]::after{right:0;height:2px}
+@media(max-width:680px){
+ .site-header{gap:clamp(10px,4vw,26px);letter-spacing:.035em}
+ .site-header nav{gap:clamp(10px,4vw,22px);font-size:clamp(11px,3.1vw,13px)}
+ .site-header nav a{white-space:nowrap}
+ .site-header>.nav-contact{font-size:clamp(11px,3.1vw,13px)}
+}
+@media(max-width:355px){
+ .site-header,.site-header.is-floating{padding-inline:10px;gap:10px}
+ .site-header nav{gap:10px}
+}
+
+/* 企业 AI 落地 */
+#portfolio{--gutter:4.2vw}
+#portfolio>.work{padding-top:clamp(84px,7.5vw,130px);padding-inline:0}
+#field{padding-bottom:clamp(84px,7.5vw,130px)}
+#portfolio .wide-heading{margin:0 var(--gutter) clamp(30px,3.05vw,56px)}
+#portfolio .wide-heading h2{font-size:clamp(48px,5vw,100px);line-height:1.08}
+#portfolio .wide-heading p{margin:2px 0 12px}
+.field .field-nav{margin-inline:var(--gutter);display:grid;grid-template-columns:repeat(5,1fr);gap:1.4vw;border-block:1px solid var(--line);scroll-margin-top:98px}
+.field .field-nav button:nth-child(n){display:flex;gap:1vw;align-items:baseline;justify-content:center;font-size:clamp(16px,1.4vw,28px);padding:1.04em 0;border-top:0;white-space:nowrap}
+.field .field-nav button:first-child{justify-content:flex-start}
+.field .field-nav button:last-child{justify-content:flex-end}
+.field .field-nav button span{display:inline;margin:0;font-size:11px;font-weight:600;font-variant-numeric:tabular-nums}
+.field-nav em{display:none;font-style:normal}
+.field .field-nav button span{color:var(--accent)}
+.field .field-nav button:is([aria-pressed=true],:hover){border-color:var(--accent);color:var(--accent)}
+.field .field-nav button:focus-visible{outline-color:var(--accent)}
+.field .section-number{color:var(--accent)}
+.practice{margin:0 var(--gutter);animation:arrive .22s ease}
+.context{display:flex;gap:1.25em;font-size:clamp(16px,1.24vw,21px);line-height:1.85;color:#dadade;margin:clamp(22px,2.25vw,40px) 0;text-wrap:pretty}
+.context b{font-weight:700;color:#fff;flex:none}
+.context ul{list-style:none;display:grid;gap:.32em;margin:0;padding:0}
+.context li{position:relative;padding-left:1.05em}
+.context li::before{content:"";position:absolute;left:0;top:.88em;width:5px;height:5px;background:var(--accent);border-radius:50%}
+.pairs{border-bottom:1px solid var(--line)}
+.pair{display:grid;grid-template-columns:43% 57%;font-size:clamp(15px,1.16vw,21px);line-height:1.65;border-top:1px solid #ffffff20}
+.pair>div{display:flex;align-items:center;padding:clamp(13px,1.18vw,25px) 2vw clamp(13px,1.18vw,25px) 0;position:relative}
+.pair>div:first-child{color:#b8b8c0}
+.pair>div:last-child{padding-inline:3.6vw 1.35vw;color:#ebebed;background:linear-gradient(90deg,color-mix(in srgb,var(--accent) 7%,transparent),color-mix(in srgb,var(--accent) 2%,transparent))}
+.pair b,.pair.heading>div:last-child{color:var(--accent);font-weight:650}
+.pair.heading{font-size:12px;letter-spacing:.16em;font-weight:700;line-height:1.35;border-top:1px solid var(--line)}
+.pair.heading>div{padding-block:14px}
+.pair.heading>div:first-child{padding-left:3.2vw}
+.pair svg{position:absolute;left:0;top:50%;transform:translate(-50%,-50%);color:var(--accent)}
+.pair p{text-wrap:pretty}
+.ordinal{color:#878790;flex:0 0 3.2vw;font-size:11px;font-variant-numeric:tabular-nums;letter-spacing:.06em}
+.figures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:clamp(25px,2.65vw,54px) 0}
+.figures.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.figures.times,.figures.duo{grid-template-columns:repeat(2,minmax(0,1fr))}
+.figures>div{display:flex;flex-direction:column;gap:6px;padding-left:3vw;border-left:1px solid var(--line)}
+.figures>div:first-child{padding-left:0;border:0}
+.figures dt{font-size:clamp(14px,1.13vw,21px);font-weight:600}
+.figures dd:first-of-type{order:-1;color:var(--accent);font-size:clamp(34px,3.5vw,70px);line-height:1.17;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.figures dd:last-child{font-size:clamp(13px,.96vw,17px);line-height:1.6;color:#a9a9b2}
+.case-bottom{border-top:1px solid var(--line);display:flex;align-items:center;justify-content:flex-end;gap:20px;padding-top:14px}
+.case-bottom button{font-size:14px;white-space:nowrap;padding:9px 0;font-weight:600}
+.case-bottom button:hover{color:var(--accent)}
+@media(max-width:1000px){
+ .figures.four>div:not(:first-child){padding-left:1.9vw}
+ .figures.four dt{font-size:clamp(12px,1.85vw,14px)}
+ .figures.four dd:first-of-type{font-size:clamp(26px,4.35vw,34px)}
+ .figures.four dd:last-child{font-size:12px}
+}
+@media(max-width:900px){
+ .pair>div:last-child{padding-left:24px}
+ .pair>div:first-child{padding-right:22px}
+ .pair svg{width:21px}
+ .field .field-nav button:nth-child(n){font-size:15px}
+}
+@media(max-width:760px){
+ #portfolio{--gutter:20px}
+ #portfolio .wide-heading h2{font-size:clamp(34px,9.5vw,55px)}
+ .field .field-nav{gap:0;scroll-margin-top:85px}
+ .field .field-nav button:nth-child(n){justify-content:center;gap:4px;flex-direction:column;align-items:center;font-size:clamp(14px,3.8vw,18px);padding:12px 0}
+ .field-nav em{display:block}
+ .field-nav b{display:none}
+ .field .field-nav button span{font-size:10px}
+ .context{display:flex;gap:1.25em;font-size:15px;line-height:1.75}
+ .pair{grid-template-columns:40% 60%;line-height:1.6;font-size:14px}
+ .pair>div:last-child{padding-inline:18px 5px}
+ .pair>div:first-child{padding-right:16px}
+ .pair.heading>div:first-child{padding-left:0}
+ .pair.heading{font-size:10px}
+ .ordinal{display:none}
+ .pair svg{width:16px}
+ .figures>div{padding-left:2.4vw;gap:5px}
+ .figures dd:first-of-type{font-size:clamp(21px,5.9vw,34px)}
+ .figures dt{font-size:13px;line-height:1.4}
+ .figures dd:last-child{font-size:12px}
+ .case-bottom{align-items:flex-start;flex-direction:column;gap:4px}
+ .case-bottom button{align-self:flex-end}
+}
+@media(max-width:580px){
+ .figures,.figures.times{display:block;margin:14px 0}
+ .figures>div,.figures>div:first-child{display:grid;grid-template-columns:39% 1fr;column-gap:4%;row-gap:2px;padding:14px 0;border:none}
+ .figures>div+div{border-top:1px solid #ffffff14}
+ .figures dd:first-of-type{grid-row:1/3;align-self:center;font-size:clamp(24px,6.9vw,36px)}
+ .figures.times dd:first-of-type{font-size:clamp(17px,4.8vw,25px)}
+ .figures.times>div{grid-template-columns:46% 1fr}
+ .figures dt{font-size:14px}
+}
+@media(max-width:635px){
+ .context{display:block}
+ .context ul{margin-top:.35em}
+ .figures.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:22px 0;row-gap:21px}
+ .figures.four>div:nth-child(n){display:flex;gap:4px;border:0;padding:0}
+ .figures.four>div:nth-child(even){padding-left:3.2vw;border-left:1px solid var(--line)}
+ .figures.four dd:first-of-type{font-size:clamp(25px,7.4vw,34px);align-self:flex-start}
+ .figures.four dt{font-size:clamp(12px,3.4vw,14px)}
+}
+@media(max-width:360px){
+ #portfolio{--gutter:14px}
+ .pair{font-size:13px}
+ .figures.times dd:first-of-type{font-size:16px}
+ .figures dt{font-size:13px}
+}
+
+.field .field-nav button:not([aria-pressed=true]):not(:hover){color:#b1b1b9}
+.field .field-nav button[aria-pressed=true]{background:linear-gradient(0deg,color-mix(in srgb,var(--accent) 8%,transparent),transparent 84%)}
+.field .stat-compare{display:flex;gap:.4em;align-items:baseline;flex-wrap:wrap;row-gap:0}
+.stat-compare i{font-style:normal;color:var(--accent)}
+.stat-compare span{white-space:nowrap}
+.stat-compare span:last-child{color:#dddde0}
+.engineering-path,.media-flow{
+ --tint:color-mix(in srgb,var(--accent) 35%,transparent);
+ display:flex;align-items:center;justify-content:space-between;gap:12px;
+ color:#e3e3e8;padding:20px 0;font-size:clamp(13px,1.03vw,17px);
+ border-bottom:1px solid var(--line);line-height:1.5;font-weight:500
+}
+.engineering-path span:not(:last-child){flex:auto;display:flex;align-items:center;gap:12px}
+.engineering-path span:not(:last-child)::after{content:"";flex:1;min-width:12px;height:8px;background:var(--accent);clip-path:polygon(0 42%,calc(100% - 6px) 42%,calc(100% - 6px) 0,100% 50%,calc(100% - 6px) 100%,calc(100% - 6px) 58%,0 58%)}
+.engineering-path span:nth-last-child(2){color:var(--accent);font-weight:700}
+.engineering-path span:nth-last-child(2)::before{content:"↻";margin-right:-8px;font-size:18px}
+.media-flow{display:grid;grid-template-columns:repeat(5,1fr);position:relative;gap:0;text-align:center;padding:19px 0 12px}
+.media-input,.media-step{display:grid;gap:4px;position:relative;justify-items:center}
+.media-input span{border-radius:4px;color:var(--accent);border:1px solid var(--tint);padding:2px .7em;width:8em}
+.media-step small{font-size:.87em;color:#bdbdc8}
+.media-step::before{content:"→";color:var(--accent);position:absolute;font-size:1.4em;left:0;top:50%;transform:translate(-50%,-50%)}
+.media-flow figcaption{grid-column:1/-1;display:flex;align-items:end;gap:10px;margin-inline:10%;font-size:.91em;color:var(--accent);height:32px;line-height:1.1;white-space:nowrap}
+.media-flow figcaption::before,.media-flow figcaption::after{content:"";flex:1;height:15px;margin-bottom:.45em;border-bottom:1px solid var(--tint)}
+.media-flow figcaption::before{border-left:1px solid var(--tint);border-radius:0 0 0 6px}
+.media-flow figcaption::after{border-right:1px solid var(--tint);border-radius:0 0 6px}
+.media-input::after{content:"";position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);border-inline:4px solid transparent;border-bottom:6px solid var(--accent)}
+@media(max-width:1050px){
+ .engineering-path,.engineering-path span:not(:last-child){gap:7px}
+ .engineering-path span:nth-last-child(2)::before{margin-right:-3px}
+ .field .figures.four>div:not(:first-child){padding-left:1.5vw}
+}
+@media(max-width:760px){
+ .engineering-path{font-size:12px}
+ .figures.four dt{font-size:12px}
+ .field .stat-compare{gap:.22em;row-gap:0}
+ .field .figures.four>div .stat-compare{font-size:11.5px}
+}
+@media(max-width:635px){
+ .engineering-path{display:grid;grid-template-columns:repeat(3,1fr);row-gap:12px;font-size:12px;padding-block:15px}
+ .engineering-path span:nth-child(3n){text-align:center;justify-content:center}
+ .engineering-path span:nth-child(3)::after{display:none}
+ .engineering-path span:not(:last-child){gap:4px}
+ .engineering-path span:nth-last-child(2)::before{display:none}
+ .media-flow{grid-template-columns:repeat(2,1fr);padding:15px 0;gap:12px 8px;font-size:12px}
+ .media-input{grid-column:1/-1;display:flex;justify-content:space-around;gap:6px;margin-bottom:10px}
+ .media-input span{width:40%}
+ .media-input::after{top:calc(100% + 11px);border-bottom:none;border-top:6px solid var(--accent)}
+ .media-input::before{content:"";position:absolute;left:25%;right:25%;top:100%;height:10px;border:solid var(--tint);border-width:0 1px 1px}
+ .media-step{gap:0}
+ .media-step:nth-child(2)::before{display:none}
+ .media-step:nth-child(4){grid-area:3/2}
+ .media-step:nth-child(4)::before{content:"↓";left:50%;top:-7px}
+ .media-step:nth-child(5){grid-area:3/1}
+ .media-step:nth-child(5)::before{display:none}
+ .media-step:nth-child(4)::after{content:"←";color:var(--accent);position:absolute;font-size:1.4em;left:-4px;top:50%;transform:translate(-50%,-50%)}
+ .media-flow figcaption{margin:0;height:auto;justify-content:center;font-size:12px}
+ .media-flow figcaption::before{content:"↺";font-size:18px;flex:0;border:none;height:auto;margin:0}
+ .media-flow figcaption::after{display:none}
+}
+@media(max-width:580px){
+ .figures.duo>div,.figures.duo>div:first-child{grid-template-columns:29% 1fr}
+ .field .figures.times>div,.field .figures.times>div:first-child{display:flex;align-items:flex-start;gap:5px}
+ .field .figures.times dd:first-of-type{font-size:clamp(24px,6.7vw,33px);align-self:flex-start}
+}
+
+.engineering-path b{color:var(--accent);border-right:1px solid var(--tint);padding-right:15px;margin-right:5px}
+@media(max-width:760px){
+ .engineering-path b{padding-right:9px;margin-right:0}
+}
+@media(max-width:635px){
+ .engineering-path b{grid-column:1/-1;border:0}
+}
+@media(min-width:636px) and (max-height:820px){
+ .field .context{margin-block:16px;line-height:1.7}
+ .field .pair>div{padding-block:10px}
+ .field .figures{margin-block:18px}
+ .media-flow{padding-block:13px 10px}
+ .engineering-path{padding-block:14px}
+}
+
+/* 营销与创意 */
+#portfolio>#work{padding-top:clamp(64px,8svh,100px)}
+#work>.wide-heading{display:grid;grid-template-columns:auto 1fr;align-items:center;column-gap:12px;margin-bottom:clamp(16px,2.4svh,32px)}
+#work>.wide-heading p{margin:0}
+#work>.wide-heading h2{grid-column:1/-1;font-size:clamp(34px,min(6.5vw,6.6svh),78px);margin-top:6px}
+#work{
+ --group-gap:clamp(19px,3svh,38px);
+ --section-space:clamp(40px,6.8svh,80px);
+ --rail-gap:clamp(10px,1.3vw,24px);
+ --caption:clamp(54px,7.4svh,74px);
+ --columns:5;
+}
+#work .work-group{padding:var(--group-gap) 0;scroll-margin-top:84px}
+#work .work-group:not(:last-child){padding-bottom:var(--section-space)}
+#work .work-group + .work-group{padding-top:var(--section-space)}
+#work .personal-work{padding-bottom:0}
+#work .group-intro{
+ display:flex;align-items:flex-end;justify-content:space-between;gap:12px;
+ margin:0 var(--gutter) clamp(12px,1.8svh,22px);position:relative
+}
+#work .group-intro h3{font-size:clamp(39px,min(6.6vw,7.35svh),94px);line-height:1.10}
+#work .personal-work h3{font-size:clamp(32px,min(5.2vw,6.1svh),72px);line-height:1.12}
+#work .group-intro>p{font-size:clamp(14px,1.27vw,20px);line-height:1.6}
+#work .eyebrow{display:block;margin:0 0 5px;font-size:clamp(9px,.81vw,12px);line-height:1.35;letter-spacing:.16em}
+#work .carousel-shell{margin-inline:var(--gutter)}
+#work .work-rail{
+ position:relative;grid-auto-columns:calc((100% - (var(--columns) - 1) * var(--rail-gap)) / var(--columns));
+ gap:var(--rail-gap);padding:0;scrollbar-width:none;overscroll-behavior-x:contain
+}
+#work .work-card{min-width:0;container-type:inline-size}
+#work .work-card:hover .work-visual{transform:none}
+#work .work-card:focus-visible{outline-offset:-3px}
+#work .work-visual{width:100%}
+#work .work-visual img{transition:transform .28s}
+#work .work-card:hover img{transform:scale(1.035)}
+#work .card-index{top:12px;left:12px;text-shadow:0 1px 5px #000b}
+#work .play-mark{width:clamp(42px,4.4vw,66px);height:auto;aspect-ratio:1;font-size:clamp(14px,1.4vw,20px)}
+#work .work-card-copy{padding:clamp(8px,1.28svh,15px) 0 0;height:var(--caption)}
+#work .work-card-copy .eyebrow{font-size:clamp(9px,.76vw,12px);margin-bottom:4px}
+#work .work-card-copy h4{font-size:clamp(13px,min(1.3vw,2.25svh,8.15cqw),20px);line-height:1.35;text-wrap:balance}
+#work .carousel-controls{bottom:var(--caption);margin:0}
+#work .carousel-controls button{top:50%;width:clamp(34px,3.6vw,46px);height:auto;aspect-ratio:1}
+#work .carousel-controls .carousel-prev{left:0;transform:translate(-50%,-50%)}
+#work .carousel-controls .carousel-next{right:0;transform:translate(50%,-50%)}
+@media(min-aspect-ratio:17/10){#work{--columns:6}}
+@media(max-aspect-ratio:7/5){#work{--columns:4}}
+@media(max-aspect-ratio:21/20){#work{--columns:3}}
+@media(max-aspect-ratio:3/4){#work{--columns:2}}
+@media(max-width:760px){
+ #work{--columns:3}
+ #work .carousel-controls button{width:32px;font-size:16px}
+}
+@media(max-width:580px){
+ #work{--columns:2;--caption:67px}
+ #work .group-intro{align-items:flex-start;flex-direction:column;gap:6px}
+ #work .group-intro h3{font-size:43px}
+ #work .group-intro>p{font-size:13px}
+ #work .eyebrow{letter-spacing:.12em}
+ #work .work-group{scroll-margin-top:70px}
+}
+@media(min-width:460px) and (max-width:580px) and (min-aspect-ratio:2/3){#work{--columns:3}}
+@media(min-width:700px) and (max-width:760px) and (min-aspect-ratio:1/1){#work{--columns:4}}
+@media(max-width:360px){#work .carousel-controls button{width:27px}}
+@media(max-height:700px){
+ #portfolio>#work{padding-top:60px}
+ #work>.wide-heading h2{font-size:36px}
+ #work>.wide-heading{margin-bottom:12px}
+ #work{--group-gap:16px}
+}
+/* 两支广告共享画面、标题、背景和工具的行高 */
+.ad-controls{display:none}
+#work .ad-case-grid{
+ --copy-inset:clamp(12px,1.54vw,28px);
+ --film:clamp(212px,min(30vw,41svh),580px);
+ padding:0;margin-inline:var(--gutter);gap:0 var(--rail-gap);
+ grid-template-columns:minmax(0,1.31fr) minmax(0,1fr);
+ grid-template-rows:var(--film) auto auto auto
+}
+#work .ad-case{min-width:0;max-width:none;height:auto;display:grid;grid-row:1/5;grid-template-rows:subgrid;grid-template-columns:minmax(0,1fr)}
+#work .case-video{height:100%;min-height:0;width:100%;object-fit:contain;background:#050505}
+#work .case-copy{display:contents}
+#work .ad-heading{padding:13px var(--copy-inset) 10px;align-self:center}
+#work .ad-heading h4{margin:0;min-height:0;line-height:1.35;font-size:clamp(15px,1.48vw,23px)}
+#work .case-line{min-height:0;align-items:stretch;margin-inline:var(--copy-inset);padding:10px 0;grid-template-columns:4.4em minmax(0,1fr);gap:10px;font-size:clamp(12px,1.05vw,16px)}
+#work .case-line span{font-size:inherit;line-height:1.55}
+#work .case-line p{line-height:1.55;color:#dbdbdf}
+@media(max-width:960px){
+ #work .ad-case-grid{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+ #work .case-line{grid-template-columns:1fr;grid-template-rows:auto 1fr;gap:4px;padding:8px 0;align-content:start}
+ #work .case-line span{font-size:11px}
+}
+@media(max-width:620px){
+ #work{--section-space:clamp(32px,5.5svh,54px)}
+ #work .personal-work{scroll-margin-top:calc(70px + var(--group-gap) - var(--section-space))}
+ #work .personal-work .group-intro{display:block}
+ #work .personal-work .group-intro p{margin-top:5px;justify-self:start}
+ #work .personal-work h3{font-size:clamp(24px,7.6vw,34px)}
+ .ad-controls{position:absolute;right:0;bottom:0;display:flex;gap:8px}
+ .ad-controls button{width:36px;height:36px;border:1px solid #ffffff42;border-radius:50%;font-size:16px}
+ #work .ad-case-grid{
+  position:relative;grid-template-columns:100% 100%;overflow-x:auto;scroll-snap-type:x mandatory;
+  scrollbar-width:none;overscroll-behavior-x:contain;scroll-behavior:smooth;
+  --film:clamp(170px,min(40svh,100svh - 422px),450px);--copy-inset:15px;
+ }
+ #work .ad-case{scroll-snap-align:start}
+ #work .case-line{font-size:13px}
+ #work .ad-heading h4{font-size:16px}
+}
+@media(max-width:620px) and (max-height:640px){
+ #portfolio>#work{padding-top:47px}
+ #work .group-intro h3{font-size:36px}
+ #work .personal-work h3{font-size:clamp(24px,7.6vw,34px)}
+ #work>.wide-heading h2{margin-top:3px;font-size:31px}
+ #work .group-intro{gap:3px;margin-bottom:10px}
+ #work .case-line{padding:6px 0;font-size:12px}
+ #work .ad-heading{padding-block:10px 7px}
+ #work .personal-work .eyebrow{margin-bottom:2px}
+}
+@media(prefers-reduced-motion:reduce){
+ #work .ad-case-grid{scroll-behavior:auto}
+}
+.clip-frame{position:relative;overflow:hidden;min-height:0;background:#050505}.clip-frame video{position:absolute;inset:0}.clip-start{position:absolute;inset:0;width:100%;height:100%;display:grid;place-items:center;cursor:pointer;background:linear-gradient(transparent 75%,#0006);color:white}.clip-start span{display:grid;place-items:center;border-radius:999px;border:1px solid #fff9;min-width:54px;height:54px;padding:0 15px;background:#0b0b0bcc;font-size:15px;font-weight:700;backdrop-filter:blur(10px)}.clip-start:focus-visible span{outline:2px solid #c8ff37}.clip-start:disabled{cursor:progress}</style></head><body><div id="root"><main><header class="site-header"><nav aria-label="主导航"><a href="#about">关于我</a><a href="#field">企业 AI 落地</a><a href="#work">营销与创意</a></nav><a class="nav-contact" href="#contact">联系我</a></header><section class="hero" id="top"><video class="hero-video" autoPlay="" muted="" loop="" playsInline="" preload="metadata" aria-hidden="true"><source src="hero-background.mp4" type="video/mp4"/></video><div class="hero-video-shade" aria-hidden="true"></div><div class="hero-kicker"><span>PORTFOLIO / 2026</span></div><div class="hero-content"><h1><span>HI, I&#x27;M</span>Ashley</h1><div class="hero-role hero-role-primary"><span>FDE PROJECTS</span><span>×</span><span>GLOBAL MARKETING</span></div><div class="hero-bottom"><a class="gradient-button hero-work-button" href="#portfolio">查看作品</a></div></div></section><section class="about section-pad" id="about"><div class="section-heading"><span class="section-number">01</span><p>ABOUT ME</p><h2>关于我</h2></div><div class="about-grid"><div class="about-copy"><div class="about-points"><article class="about-point"><span>01</span><p>我是 Ashley，曾在安克创新和影石负责海外社媒与整合营销，做过品牌活动策划和创作者运营。</p></article><article class="about-point"><span>02</span><p>离职后，我自学 AIGC，在一家电气制造企业为预算、技术、跟单和新媒体团队搭建 AI 工作流。我从各岗位最棘手的问题入手，降低成本、提高效率、改善交付质量。</p></article><article class="about-point"><span>03</span><p>我学的是社会学和市场营销，从零开始用 AI 开发工具。我用自制的提词器和封面生成器加快视频制作，也为团队搭建了知识库，让同事能按岗位查找、试用和改进彼此的工具。</p></article></div></div></div></section><section id="portfolio" aria-label="我的作品"><section class="work section-pad field" id="field" style="--accent:#c8ff37"><div class="section-heading wide-heading"><span class="section-number">02</span><p>FDE / AI IN MANUFACTURING</p><h2>企业 AI 落地</h2></div><div class="field-nav" role="group" aria-label="切换业务案例"><button style="--accent:#c8ff37" aria-label="电气报价" aria-pressed="true" aria-controls="practice"><span>0<!-- -->1</span><b>电气报价</b><em>预算</em></button><button style="--accent:#65d6ff" aria-label="技术设计" aria-pressed="false" aria-controls="practice"><span>0<!-- -->2</span><b>技术设计</b><em>技术</em></button><button style="--accent:#ffbc65" aria-label="跟单工作台" aria-pressed="false" aria-controls="practice"><span>0<!-- -->3</span><b>跟单工作台</b><em>跟单</em></button><button style="--accent:#ff88bb" aria-label="新媒体创作" aria-pressed="false" aria-controls="practice"><span>0<!-- -->4</span><b>新媒体创作</b><em>新媒体</em></button><button style="--accent:#bc9aff" aria-label="企业知识库" aria-pressed="false" aria-controls="practice"><span>0<!-- -->5</span><b>企业知识库</b><em>知识库</em></button></div><article id="practice" aria-label="电气报价" class="practice"><div aria-live="polite" class="context"><b>背景</b><ul><li>非标柜配置各异，人工对照 CAD 图纸逐柜录入，耗时且容易错录、漏项。</li><li>同一份清单换个品牌就要重新选型核价。报价周期长、成本难压低，影响接单。</li></ul></div><div class="pairs" role="table" aria-label="工作流程前后对照"><div class="pair heading" role="row"><div role="columnheader">BEFORE</div><div role="columnheader">AFTER</div></div><div class="pair" role="row"><div role="cell"><span class="ordinal" aria-hidden="true">0<!-- -->1</span><p>对照 CAD 图纸逐柜抄录型号和数量</p></div><div role="cell"><svg aria-hidden="true" width="28" height="14" viewBox="0 0 28 14" fill="none"><path d="M1 7 H26 M20 1 L26 7 L20 13" stroke="currentColor" stroke-width="1.4"></path></svg><p><b>AI 逐柜识图</b>，按回路生成元器件清单</p></div></div><div class="pair" role="row"><div role="cell"><span class="ordinal" aria-hidden="true">0<!-- -->2</span><p>核对 CAD 原图、回路底稿与报价表</p></div><div role="cell"><svg aria-hidden="true" width="28" height="14" viewBox="0 0 28 14" fill="none"><path d="M1 7 H26 M20 1 L26 7 L20 13" stroke="currentColor" stroke-width="1.4"></path></svg><p><b>AI 逐柜交叉核对</b>，按柜号标出漏项、型号和数量差异</p></div></div><div class="pair" role="row"><div role="cell"><span class="ordinal" aria-hidden="true">0<!-- -->3</span><p>在十多万条记录中手动查价，慢且易错</p></div><div role="cell"><svg aria-hidden="true" width="28" height="14" viewBox="0 0 28 14" fill="none"><path d="M1 7 H26 M20 1 L26 7 L20 13" stroke="currentColor" stroke-width="1.4"></path></svg><p><b>AI 按客户要求拟定多套方案</b>，再从自建价格库按型号匹配单价</p></div></div><div class="pair" role="row"><div role="cell"><span class="ordinal" aria-hidden="true">0<!-- -->4</span><p>只看总价，难定位高成本元件</p></div><div role="cell"><svg aria-hidden="true" width="28" height="14" viewBox="0 0 28 14" fill="none"><path d="M1 7 H26 M20 1 L26 7 L20 13" stroke="currentColor" stroke-width="1.4"></path></svg><p><b>AI 完成多方案成本分析</b>，定位价差来源，测算替换元件的降本空间</p></div></div></div><dl class="figures four" aria-label="数据指标"><div><dt>高低压柜报价工时降幅</dt><dd>≥50%</dd><dd class="stat-compare"><span>逐柜手录</span><i aria-hidden="true">→</i><span>批量识图</span></dd></div><div><dt>元器件清单错误率降幅</dt><dd>70%</dd><dd class="stat-compare"><span>人工查错</span><i aria-hidden="true">→</i><span>三方核对</span></dd></div><div><dt>报价方案平均成本降幅</dt><dd>约 10%</dd><dd class="stat-compare"><span>原方案</span><i aria-hidden="true">→</i><span>多方案择优</span></dd></div><div><dt>元器件价格记录（条）</dt><dd>147,807</dd><dd class="stat-compare"><span>分散查价</span><i aria-hidden="true">→</i><span>统一匹配</span></dd></div></dl><div class="case-bottom"><button>技术设计<!-- -->　→</button></div></article></section><section class="work section-pad" id="work"><div class="section-heading wide-heading"><span class="section-number">03</span><p>MARKETING / CREATIVE WORK</p><h2>营销与创意</h2></div><article class="work-group brand-insta"><div class="group-intro"><div><span class="eyebrow">SENIOR DIGITAL MARKETING SPECIALIST</span><h3>Insta360</h3></div><p>线上活动策划 × 社媒创意</p></div><div class="carousel-shell"><div class="carousel-controls" aria-label="Insta360 作品轮播控制"><button class="carousel-prev" type="button" aria-label="向前浏览Insta360 作品">←</button><button class="carousel-next" type="button" aria-label="向后浏览Insta360 作品">→</button></div><div class="work-rail"><a class="work-card" href="https://www.instagram.com/reel/DXW2KIiGYDD/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看色环挑战"><div class="work-visual accent-lime"><img src="image1.webp" alt="" loading="lazy"/><span class="card-index">01</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">Instagram</span><h4>色环挑战</h4></div></div></a><a class="work-card" href="https://www.instagram.com/reel/DXGDek1DOEV/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看拖鞋视角"><div class="work-visual accent-lime"><img src="image2.webp" alt="" loading="lazy"/><span class="card-index">02</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">Instagram</span><h4>拖鞋视角</h4></div></div></a><a class="work-card" href="https://www.instagram.com/reel/DWO6mrPCAKY/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看胶带转场"><div class="work-visual accent-lime"><img src="image3.webp" alt="" loading="lazy"/><span class="card-index">03</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">Instagram</span><h4>胶带转场</h4></div></div></a><a class="work-card" href="https://www.instagram.com/reel/DVLvdbLFBMZ/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看锅碗瓢盆"><div class="work-visual accent-lime"><img src="image4.webp" alt="" loading="lazy"/><span class="card-index">04</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">Instagram</span><h4>锅碗瓢盆</h4></div></div></a><a class="work-card" href="https://www.youtube.com/shorts/hqDJQxuLi_4" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看骑车煮面挑战"><div class="work-visual accent-lime"><img src="image5.webp" alt="" loading="lazy"/><span class="card-index">05</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">YouTube Shorts</span><h4>骑车煮面挑战</h4></div></div></a><a class="work-card" href="https://www.youtube.com/shorts/Sf7WzCBKVus" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看追车挑战"><div class="work-visual accent-lime"><img src="image6.webp" alt="" loading="lazy"/><span class="card-index">06</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">YouTube Shorts</span><h4>追车挑战</h4></div></div></a><a class="work-card" href="https://www.tiktok.com/@insta360_official/video/7631042791111527693?lang=en-GB" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看小猫喝水"><div class="work-visual accent-lime"><img src="image7.webp" alt="" loading="lazy"/><span class="card-index">07</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">TikTok</span><h4>小猫喝水</h4></div></div></a><a class="work-card" href="https://www.tiktok.com/@insta360_official/video/7628628683170893069?lang=en-GB" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看乌龟船"><div class="work-visual accent-lime"><img src="image8.webp" alt="" loading="lazy"/><span class="card-index">08</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">TikTok</span><h4>乌龟船</h4></div></div></a><a class="work-card" href="https://www.tiktok.com/@insta360_official/video/7622142826549087502?lang=en-GB" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看盗梦空间"><div class="work-visual accent-lime"><img src="image9.webp" alt="" loading="lazy"/><span class="card-index">09</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">TikTok</span><h4>盗梦空间</h4></div></div></a><a class="work-card" href="https://www.tiktok.com/@insta360_official/video/7616010344036666637?lang=en-GB" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看手表转场"><div class="work-visual accent-lime"><img src="image10.webp" alt="" loading="lazy"/><span class="card-index">10</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">TikTok</span><h4>手表转场</h4></div></div></a><a class="work-card" href="https://www.tiktok.com/@insta360_official/video/7611864098770324750?lang=en-GB" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看火坑视角"><div class="work-visual accent-lime"><img src="image11.webp" alt="" loading="lazy"/><span class="card-index">11</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">TikTok</span><h4>火坑视角</h4></div></div></a><a class="work-card" href="https://www.instagram.com/reel/DXW2KIiGYDD/" target="_blank" rel="noreferrer" tabindex="0" aria-label="查看色环挑战"><div class="work-visual accent-lime"><img src="image1.webp" alt="" loading="lazy"/><span class="card-index">01</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">Instagram</span><h4>色环挑战</h4></div></div></a><a class="work-card" href="https://www.instagram.com/reel/DXGDek1DOEV/" target="_blank" rel="noreferrer" tabindex="0" aria-label="查看拖鞋视角"><div class="work-visual accent-lime"><img src="image2.webp" alt="" loading="lazy"/><span class="card-index">02</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">Instagram</span><h4>拖鞋视角</h4></div></div></a><a class="work-card" href="https://www.instagram.com/reel/DWO6mrPCAKY/" target="_blank" rel="noreferrer" tabindex="0" aria-label="查看胶带转场"><div class="work-visual accent-lime"><img src="image3.webp" alt="" loading="lazy"/><span class="card-index">03</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">Instagram</span><h4>胶带转场</h4></div></div></a><a class="work-card" href="https://www.instagram.com/reel/DVLvdbLFBMZ/" target="_blank" rel="noreferrer" tabindex="0" aria-label="查看锅碗瓢盆"><div class="work-visual accent-lime"><img src="image4.webp" alt="" loading="lazy"/><span class="card-index">04</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">Instagram</span><h4>锅碗瓢盆</h4></div></div></a><a class="work-card" href="https://www.youtube.com/shorts/hqDJQxuLi_4" target="_blank" rel="noreferrer" tabindex="0" aria-label="查看骑车煮面挑战"><div class="work-visual accent-lime"><img src="image5.webp" alt="" loading="lazy"/><span class="card-index">05</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">YouTube Shorts</span><h4>骑车煮面挑战</h4></div></div></a><a class="work-card" href="https://www.youtube.com/shorts/Sf7WzCBKVus" target="_blank" rel="noreferrer" tabindex="0" aria-label="查看追车挑战"><div class="work-visual accent-lime"><img src="image6.webp" alt="" loading="lazy"/><span class="card-index">06</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">YouTube Shorts</span><h4>追车挑战</h4></div></div></a><a class="work-card" href="https://www.tiktok.com/@insta360_official/video/7631042791111527693?lang=en-GB" target="_blank" rel="noreferrer" tabindex="0" aria-label="查看小猫喝水"><div class="work-visual accent-lime"><img src="image7.webp" alt="" loading="lazy"/><span class="card-index">07</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">TikTok</span><h4>小猫喝水</h4></div></div></a><a class="work-card" href="https://www.tiktok.com/@insta360_official/video/7628628683170893069?lang=en-GB" target="_blank" rel="noreferrer" tabindex="0" aria-label="查看乌龟船"><div class="work-visual accent-lime"><img src="image8.webp" alt="" loading="lazy"/><span class="card-index">08</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">TikTok</span><h4>乌龟船</h4></div></div></a><a class="work-card" href="https://www.tiktok.com/@insta360_official/video/7622142826549087502?lang=en-GB" target="_blank" rel="noreferrer" tabindex="0" aria-label="查看盗梦空间"><div class="work-visual accent-lime"><img src="image9.webp" alt="" loading="lazy"/><span class="card-index">09</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">TikTok</span><h4>盗梦空间</h4></div></div></a><a class="work-card" href="https://www.tiktok.com/@insta360_official/video/7616010344036666637?lang=en-GB" target="_blank" rel="noreferrer" tabindex="0" aria-label="查看手表转场"><div class="work-visual accent-lime"><img src="image10.webp" alt="" loading="lazy"/><span class="card-index">10</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">TikTok</span><h4>手表转场</h4></div></div></a><a class="work-card" href="https://www.tiktok.com/@insta360_official/video/7611864098770324750?lang=en-GB" target="_blank" rel="noreferrer" tabindex="0" aria-label="查看火坑视角"><div class="work-visual accent-lime"><img src="image11.webp" alt="" loading="lazy"/><span class="card-index">11</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">TikTok</span><h4>火坑视角</h4></div></div></a><a class="work-card" href="https://www.instagram.com/reel/DXW2KIiGYDD/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看色环挑战"><div class="work-visual accent-lime"><img src="image1.webp" alt="" loading="lazy"/><span class="card-index">01</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">Instagram</span><h4>色环挑战</h4></div></div></a><a class="work-card" href="https://www.instagram.com/reel/DXGDek1DOEV/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看拖鞋视角"><div class="work-visual accent-lime"><img src="image2.webp" alt="" loading="lazy"/><span class="card-index">02</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">Instagram</span><h4>拖鞋视角</h4></div></div></a><a class="work-card" href="https://www.instagram.com/reel/DWO6mrPCAKY/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看胶带转场"><div class="work-visual accent-lime"><img src="image3.webp" alt="" loading="lazy"/><span class="card-index">03</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">Instagram</span><h4>胶带转场</h4></div></div></a><a class="work-card" href="https://www.instagram.com/reel/DVLvdbLFBMZ/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看锅碗瓢盆"><div class="work-visual accent-lime"><img src="image4.webp" alt="" loading="lazy"/><span class="card-index">04</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">Instagram</span><h4>锅碗瓢盆</h4></div></div></a><a class="work-card" href="https://www.youtube.com/shorts/hqDJQxuLi_4" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看骑车煮面挑战"><div class="work-visual accent-lime"><img src="image5.webp" alt="" loading="lazy"/><span class="card-index">05</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">YouTube Shorts</span><h4>骑车煮面挑战</h4></div></div></a><a class="work-card" href="https://www.youtube.com/shorts/Sf7WzCBKVus" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看追车挑战"><div class="work-visual accent-lime"><img src="image6.webp" alt="" loading="lazy"/><span class="card-index">06</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">YouTube Shorts</span><h4>追车挑战</h4></div></div></a><a class="work-card" href="https://www.tiktok.com/@insta360_official/video/7631042791111527693?lang=en-GB" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看小猫喝水"><div class="work-visual accent-lime"><img src="image7.webp" alt="" loading="lazy"/><span class="card-index">07</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">TikTok</span><h4>小猫喝水</h4></div></div></a><a class="work-card" href="https://www.tiktok.com/@insta360_official/video/7628628683170893069?lang=en-GB" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看乌龟船"><div class="work-visual accent-lime"><img src="image8.webp" alt="" loading="lazy"/><span class="card-index">08</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">TikTok</span><h4>乌龟船</h4></div></div></a><a class="work-card" href="https://www.tiktok.com/@insta360_official/video/7622142826549087502?lang=en-GB" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看盗梦空间"><div class="work-visual accent-lime"><img src="image9.webp" alt="" loading="lazy"/><span class="card-index">09</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">TikTok</span><h4>盗梦空间</h4></div></div></a><a class="work-card" href="https://www.tiktok.com/@insta360_official/video/7616010344036666637?lang=en-GB" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看手表转场"><div class="work-visual accent-lime"><img src="image10.webp" alt="" loading="lazy"/><span class="card-index">10</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">TikTok</span><h4>手表转场</h4></div></div></a><a class="work-card" href="https://www.tiktok.com/@insta360_official/video/7611864098770324750?lang=en-GB" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看火坑视角"><div class="work-visual accent-lime"><img src="image11.webp" alt="" loading="lazy"/><span class="card-index">11</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">TikTok</span><h4>火坑视角</h4></div></div></a></div></div></article><article class="work-group brand-anker"><div class="group-intro"><div><span class="eyebrow">BRAND MANAGEMENT</span><h3>ANKER</h3></div><p>线下展会策划 × 创作者运营</p></div><div class="carousel-shell"><div class="carousel-controls" aria-label="ANKER 作品轮播控制"><button class="carousel-prev" type="button" aria-label="向前浏览ANKER 作品">←</button><button class="carousel-next" type="button" aria-label="向后浏览ANKER 作品">→</button></div><div class="work-rail"><a class="work-card" href="https://www.instagram.com/reel/DNBZB9IPZ9-/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看超薄磁吸充电宝创意广告"><div class="work-visual accent-blue"><img src="image12.webp" alt="" loading="lazy"/><span class="card-index">01</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">Instagram</span><h4>超薄磁吸充电宝创意广告</h4></div></div></a><a class="work-card" href="https://www.instagram.com/reel/DDQFBfpv02y/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看三合一充电站创意广告"><div class="work-visual accent-blue"><img src="image13.webp" alt="" loading="lazy"/><span class="card-index">02</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">Instagram</span><h4>三合一充电站创意广告</h4></div></div></a><a class="work-card" href="https://www.instagram.com/reel/DCsrEyWv0Ee/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看表充充电宝创意广告"><div class="work-visual accent-blue"><img src="image14.webp" alt="" loading="lazy"/><span class="card-index">03</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">Instagram</span><h4>表充充电宝创意广告</h4></div></div></a><a class="work-card" href="https://www.youtube.com/shorts/vkTVogp9eyc" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看三合一高功率插头创意广告"><div class="work-visual accent-blue"><img src="image15.webp" alt="" loading="lazy"/><span class="card-index">04</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">YouTube Shorts</span><h4>三合一高功率插头创意广告</h4></div></div></a><a class="work-card" href="https://www.youtube.com/shorts/-Avvh9tuycE" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看自带线充电宝创意广告"><div class="work-visual accent-blue"><img src="image16.webp" alt="" loading="lazy"/><span class="card-index">05</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">YouTube Shorts</span><h4>自带线充电宝创意广告</h4></div></div></a><a class="work-card" href="https://www.youtube.com/shorts/zI33CwmyHTc" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看磁吸充电宝创意广告"><div class="work-visual accent-blue"><img src="image17.webp" alt="" loading="lazy"/><span class="card-index">06</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">YouTube Shorts</span><h4>磁吸充电宝创意广告</h4></div></div></a><a class="work-card" href="https://www.youtube.com/shorts/UcEEFqB3IME" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看三合一充电站创意广告"><div class="work-visual accent-blue"><img src="image18.webp" alt="" loading="lazy"/><span class="card-index">07</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">YouTube Shorts</span><h4>三合一充电站创意广告</h4></div></div></a><a class="work-card" href="https://www.instagram.com/reel/DNBZB9IPZ9-/" target="_blank" rel="noreferrer" tabindex="0" aria-label="查看超薄磁吸充电宝创意广告"><div class="work-visual accent-blue"><img src="image12.webp" alt="" loading="lazy"/><span class="card-index">01</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">Instagram</span><h4>超薄磁吸充电宝创意广告</h4></div></div></a><a class="work-card" href="https://www.instagram.com/reel/DDQFBfpv02y/" target="_blank" rel="noreferrer" tabindex="0" aria-label="查看三合一充电站创意广告"><div class="work-visual accent-blue"><img src="image13.webp" alt="" loading="lazy"/><span class="card-index">02</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">Instagram</span><h4>三合一充电站创意广告</h4></div></div></a><a class="work-card" href="https://www.instagram.com/reel/DCsrEyWv0Ee/" target="_blank" rel="noreferrer" tabindex="0" aria-label="查看表充充电宝创意广告"><div class="work-visual accent-blue"><img src="image14.webp" alt="" loading="lazy"/><span class="card-index">03</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">Instagram</span><h4>表充充电宝创意广告</h4></div></div></a><a class="work-card" href="https://www.youtube.com/shorts/vkTVogp9eyc" target="_blank" rel="noreferrer" tabindex="0" aria-label="查看三合一高功率插头创意广告"><div class="work-visual accent-blue"><img src="image15.webp" alt="" loading="lazy"/><span class="card-index">04</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">YouTube Shorts</span><h4>三合一高功率插头创意广告</h4></div></div></a><a class="work-card" href="https://www.youtube.com/shorts/-Avvh9tuycE" target="_blank" rel="noreferrer" tabindex="0" aria-label="查看自带线充电宝创意广告"><div class="work-visual accent-blue"><img src="image16.webp" alt="" loading="lazy"/><span class="card-index">05</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">YouTube Shorts</span><h4>自带线充电宝创意广告</h4></div></div></a><a class="work-card" href="https://www.youtube.com/shorts/zI33CwmyHTc" target="_blank" rel="noreferrer" tabindex="0" aria-label="查看磁吸充电宝创意广告"><div class="work-visual accent-blue"><img src="image17.webp" alt="" loading="lazy"/><span class="card-index">06</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">YouTube Shorts</span><h4>磁吸充电宝创意广告</h4></div></div></a><a class="work-card" href="https://www.youtube.com/shorts/UcEEFqB3IME" target="_blank" rel="noreferrer" tabindex="0" aria-label="查看三合一充电站创意广告"><div class="work-visual accent-blue"><img src="image18.webp" alt="" loading="lazy"/><span class="card-index">07</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">YouTube Shorts</span><h4>三合一充电站创意广告</h4></div></div></a><a class="work-card" href="https://www.instagram.com/reel/DNBZB9IPZ9-/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看超薄磁吸充电宝创意广告"><div class="work-visual accent-blue"><img src="image12.webp" alt="" loading="lazy"/><span class="card-index">01</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">Instagram</span><h4>超薄磁吸充电宝创意广告</h4></div></div></a><a class="work-card" href="https://www.instagram.com/reel/DDQFBfpv02y/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看三合一充电站创意广告"><div class="work-visual accent-blue"><img src="image13.webp" alt="" loading="lazy"/><span class="card-index">02</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">Instagram</span><h4>三合一充电站创意广告</h4></div></div></a><a class="work-card" href="https://www.instagram.com/reel/DCsrEyWv0Ee/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看表充充电宝创意广告"><div class="work-visual accent-blue"><img src="image14.webp" alt="" loading="lazy"/><span class="card-index">03</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">Instagram</span><h4>表充充电宝创意广告</h4></div></div></a><a class="work-card" href="https://www.youtube.com/shorts/vkTVogp9eyc" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看三合一高功率插头创意广告"><div class="work-visual accent-blue"><img src="image15.webp" alt="" loading="lazy"/><span class="card-index">04</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">YouTube Shorts</span><h4>三合一高功率插头创意广告</h4></div></div></a><a class="work-card" href="https://www.youtube.com/shorts/-Avvh9tuycE" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看自带线充电宝创意广告"><div class="work-visual accent-blue"><img src="image16.webp" alt="" loading="lazy"/><span class="card-index">05</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">YouTube Shorts</span><h4>自带线充电宝创意广告</h4></div></div></a><a class="work-card" href="https://www.youtube.com/shorts/zI33CwmyHTc" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看磁吸充电宝创意广告"><div class="work-visual accent-blue"><img src="image17.webp" alt="" loading="lazy"/><span class="card-index">06</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">YouTube Shorts</span><h4>磁吸充电宝创意广告</h4></div></div></a><a class="work-card" href="https://www.youtube.com/shorts/UcEEFqB3IME" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true" aria-label="查看三合一充电站创意广告"><div class="work-visual accent-blue"><img src="image18.webp" alt="" loading="lazy"/><span class="card-index">07</span><span class="play-mark">▶</span></div><div class="work-card-copy"><div><span class="eyebrow">YouTube Shorts</span><h4>三合一充电站创意广告</h4></div></div></a></div></div></article><article class="work-group personal-work"><div class="group-intro"><div><span class="eyebrow">PERSONAL AIGC LAB</span><h3>个人 AIGC 作品</h3></div><p>品牌创意广告</p><div class="ad-controls"><button type="button" aria-label="上一条广告">←</button><button type="button" aria-label="下一条广告">→</button></div></div><div class="ad-case-grid"><div class="ad-case landscape-case"><div class="clip-frame"><video class="case-video" playsInline="" preload="none" poster="nestle-cover.webp" aria-label="雀巢咖啡丝滑拿铁 AIGC 广告片"></video><button type="button" class="clip-start" aria-label="播放雀巢咖啡丝滑拿铁 AIGC 广告片"><span aria-live="polite">▶</span></button></div><div class="case-copy"><header class="ad-heading"><span class="eyebrow">CREATIVE AD / 0<!-- -->1</span><h4>雀巢咖啡丝滑拿铁 AIGC 广告片</h4></header><div class="case-line"><span>项目背景</span><p>本项目是由即梦 AI 与雀巢咖啡联合发起的 AIGC 商业创作项目。最终作品在抖音及即梦双平台同步发布并参与评选。</p></div><div class="case-line"><span>使用工具</span><p>即梦 AI、可灵 AI、image-2、Nano Banana、海螺 AI、剪映</p></div></div></div><div class="ad-case portrait-case"><div class="clip-frame"><video class="case-video" playsInline="" preload="none" poster="jianlibao-cover.webp" aria-label="健力宝橙蜜电解质 AIGC 广告片"></video><button type="button" class="clip-start" aria-label="播放健力宝橙蜜电解质 AIGC 广告片"><span aria-live="polite">▶</span></button></div><div class="case-copy"><header class="ad-heading"><span class="eyebrow">CREATIVE AD / 0<!-- -->2</span><h4>健力宝橙蜜电解质 AIGC 广告片</h4></header><div class="case-line"><span>项目背景</span><p>本项目为即梦 AI 与国民饮料品牌健力宝联合发起的 AIGC 商业创意大赛。最终作品在抖音及即梦双平台同步发布并参与评选。</p></div><div class="case-line"><span>使用工具</span><p>即梦 AI、可灵 AI、image-2、Nano Banana、海螺 AI、剪映</p></div></div></div></div></article></section></section><footer id="contact"><div class="section-heading contact-heading"><span class="section-number">04</span><p>CONTACT ME</p><h2>联系我</h2></div><div class="footer-contact"><button class="contact-copy" type="button">邮箱：silingye0330@gmail.com</button></div><p class="footer-copyright">Ashley © 2026</p></footer><div class="copy-toast" role="status" aria-live="polite"></div></main></div><script defer src="portfolio.js"></script></body></html>
